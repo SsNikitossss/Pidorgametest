@@ -1,0 +1,82 @@
+<div class="game-container">
+    <div class="header">
+      <h1>🃏 Карточная игра "Пидор" 🃏</h1>
+    </div>
+    <pre><code>    <div id="setupScreen" class="setup-screen">  
+        <h2>Настройка игры</h2>  
+        <label for="playerCount">Количество игроков:</label>  
+        <select id="playerCount">  
+            <option value="3">3 игрока</option>  
+            <option value="4" selected="">4 игрока</option>  
+            <option value="5">5 игроков</option>  
+            <option value="6">6 игроков</option>  
+        </select>  
+        <label for="deckType">Тип колоды:</label>  
+        <select id="deckType">  
+            <option value="36" selected="">36 карт (от 6 до туза)</option>  
+            <option value="52">52 карты (от 2 до туза)</option>  
+        </select>  
+        <div style="margin-top: 30px;">  
+            <button style="font-size: 1.3em; padding: 15px 40px;">  
+                Начать игру  
+            </button>  
+        </div>  
+    </div>  
+    <div id="gameBoard" class="game-board" style="display: none;">  
+        <div class="game-info">  
+            <div class="info-item">  
+                <strong>Фаза:</strong>  
+                <span id="gamePhase">Раскидка</span>  
+            </div>  
+            <div class="info-item">  
+                <strong>Козырь:</strong>  
+                <span id="trumpDisplay">-</span>  
+            </div>  
+            <div class="info-item">  
+                <strong>Текущий ход:</strong>  
+                <span id="currentPlayer">-</span>  
+            </div>  
+        </div>  
+        <div id="message" class="message" style="display: none;"></div>  
+        <div class="players-area" id="playersArea"></div>  
+        <div class="center-area">  
+            <h3>Колода и стол</h3>  
+            <div class="deck-area">  
+                <div>  
+                    <div class="deck-stack" id="deckStack"></div>  
+                    <div class="deck-count" id="deckCount">0 карт</div>  
+                </div>  
+                <div>  
+                    <h4>Стол</h4>  
+                    <div class="table-cards" id="tableCards"></div>  
+                </div>  
+            </div>  
+            <div class="controls">  
+                <button id="drawDeckBtn" style="display: none;">  
+                    Взять карту из колоды  
+                </button>  
+                <button id="takeBottomBtn" style="display: none;">  
+                    Взять нижнюю карту (не могу отбиться)  
+                </button>  
+                <button id="takeGovnoBtn" style="display: none;">  
+                    Беру говно!  
+                </button>  
+                <button id="declareOneCardBtn" style="display: none;">  
+                    Объявить "Одна карта!"  
+                </button>  
+            </div>  
+        </div>  
+        <div class="log" id="gameLog"></div>  
+    </div>  
+    <div id="winModal" class="modal">  
+        <div class="modal-content">  
+            <h2>🎉 Игра окончена! 🎉</h2>  
+            <p id="winMessage" style="font-size: 1.5em; margin: 20px 0;"></p>  
+            <button style="font-size: 1.2em;">  
+                Новая игра  
+            </button>  
+        </div>  
+    </div>  
+</code></pre>
+  </div><code>
+  </code>
